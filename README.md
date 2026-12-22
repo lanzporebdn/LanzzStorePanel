@@ -1,0 +1,2 @@
+# LanzzStorePanel
+LanzzStore admin 
